@@ -46,4 +46,7 @@ The objective of this project is to demonstrate practical skills in **Data Analy
 
 This project reflects my interest in transforming data into meaningful information that helps people understand complex problems and make informed decisions.
 
+**Dashboard Screenshot** 
+![Dashboard](https://github.com/mayankchandel1106/Covid-19_Analysis_Dashboard/blob/main/Covid-19_Analysis_Dashboard_Screenshot.jpg)
+
 **Let's connect and explore opportunities in Data Analytics, Business Intelligence, and Data-Driven Decision Making.**
